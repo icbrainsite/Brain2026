@@ -1063,27 +1063,11 @@ body.dark-mode .dark-mode-toggle .moon-icon {
     padding: var(--spacing-4xl) 0;
 }
 
-/* Universal Light & Dark Mode Colors */
 .countdown-section .section-title {
-    color: #334155; /* Fallback */
-    color: color-mix(in srgb, currentColor 85%, transparent); /* Adapts to parent text color */
-}
-
-.countdown-value {
-    color: #0D9488; /* Rich Teal - high contrast on both light & dark */
-    font-weight: 700;
-}
-
-.countdown-label {
-    color: #64748B; /* Neutral Slate - readable on both light & dark */
-}
-
-
-/* == .countdown-section .section-title {
-    color: white;
+    color: #334155;
     text-align: center;
     margin-bottom: var(--spacing-3xl);
-} == */
+}
 
 .countdown {
     display: grid;
@@ -1111,23 +1095,21 @@ body.dark-mode .dark-mode-toggle .moon-icon {
     transform: scale(1.05);
 }
 
-/* =========
 .countdown-value {
     font-size: var(--font-size-5xl);
     font-weight: 800;
-    color: white;
+    color: #0D9488;
     line-height: 1;
     margin-bottom: var(--spacing-md);
 }
 
 .countdown-label {
     font-size: var(--font-size-sm);
-    color: rgba(255, 255, 255, 0.8);
+    color: #64748B;
     text-transform: uppercase;
     letter-spacing: 1px;
     font-weight: 600;
 }
-================= */
 
 /* ===================================================
    LATEST UPDATES & ANNOUNCEMENTS SECTION
