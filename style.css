@@ -2025,6 +2025,26 @@ body.dark-mode .dark-mode-toggle .moon-icon {
   object-fit: cover;
 }
 
+#six-item-row {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 15px !important;
+  width: 100% !important;
+}
+
+#six-item-row .gallery-preview-item {
+  flex: 1 1 0% !important;
+  min-width: 0 !important; /* Forces items to shrink equally instead of stacking */
+}
+
+#six-item-row .gallery-preview-img {
+  width: 100% !important;
+  height: 200px !important;
+  object-fit: cover !important;
+}
+
+
 
 /* ===================================================
    FAQ SECTION
